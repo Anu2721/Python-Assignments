@@ -1,7 +1,9 @@
-a = int(input("Enter first number: "))
-b = int(input("Enter Second number: "))
+#Write a program to display Data Type, Memory address and Size in bytes of a variable entered by the user
 
-print("Addition: ", a + b)
-print("Substraction: ", a - b)
-print("Multiplication: ", a * b)
-print("Division: ", a / b)
+import sys
+
+a = input("Enter a valaue: ")
+
+print("Data Type:", type(a))
+print("Memory Address:", id(a))
+print("Size:", sys.getsizeof(a), "bytes")
