@@ -1,0 +1,9 @@
+def Square(No):
+    Ans = No * No
+    print(Ans)
+
+def main():
+    Square(5)
+
+if __name__ == "__main__":
+    main()
